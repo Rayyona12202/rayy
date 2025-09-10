@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+/* font-family: "Public Sans", sans-serif; */
+/* font-family: "DM Serif Display", serif; */
+
+
+:root{
+    --text: #36536B;
+    --dm: "DM Serif Display", serif;
+    --public: "Public Sans", sans-serif;
+}
+
+
+.container{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+body{
+    background-color: #EDF3F8;
+}
+
+.nav__bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 0;
+}
+
+.list, .footer__list{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-family: var(--public);
+}
+
+.list__link{
+    color: var(--text);
+}
+
+.nav__btn{
+    width: 173px;
+    height: 47px;
+    border-radius: 22px;
+    background: #BA4270;
+    box-shadow: 10px 10px 25px -10px #36536B40;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main{
+    padding: 55px 0;
+}
+
+.title{
+    font-size: 72px;
+    font-weight: 400;
+    font-family: var(--dm);
+    max-width: 546px;
+    color: var(--text);
+}
+
+.start{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.implement{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.implement__info{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.implement__info h2{
+    font-weight: 400;
+    font-size: 48px;
+    color: var(--text);
+}
+
+.implement__info p{
+    color: #6C8294;
+    line-height: 28px;
+    font-size: 18px;
+    font-family: var(--public);
+}
+
+.banking{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    font-family: var(--public);
+    color: var(--text);
+}
+
+.footer{
+    padding: 25px 0;
+    background-color: var(--text);
+}
+
+.footer__info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.footer__link{
+    color: white;
+}
+
+.messangers{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.messangers a{
+    font-size: 22px;
+    color: white;
+}
+
+#menu{
+    display: none;
+}
+
+.bar{
+    display: none;
+}
+
+
+@media (max-width: 1110px) {
+    .banking{
+        justify-content: space-around;
+    }
+}
+@media (max-width: 1040px) {
+    .title{
+        font-size: 60px;
+    }
+    .start img{
+        width: 375px;
+    }
+
+    .implement  img{
+        width: 560px;
+    }
+
+    .implement__info h2{
+        font-size: 34px;
+    }
+
+    .implement__info p{
+        font-size: 14px;
+    }
+}
+
+
+@media (max-width: 915px) {
+    .title{
+        font-size: 48px;
+    }
+    .start img{
+        width: 350px;
+    }
+
+    .implement  img{
+        width: 510px;
+    }
+
+    .implement__info h2{
+        font-size: 28px;
+    }
+    .implement__info{
+        gap: 15px;
+    }
+    .implement__info p{
+        font-size: 13px;
+        line-height: 18px;
+    }
+}
+
+@media (max-width: 760px) {
+    .start{
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .implement{
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 610px) {
+    .list__link, .footer__link{
+        font-size: 14px;
+    }
+
+    .list, .footer__list{
+        gap: 20px;
+    }
+
+    .nav__btn{
+        width: 160px;
+        height: 40px;
+    }
+}
+
+
+@media (max-width: 580px) {
+    .footer__info{
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        gap: 35px;
+    }
+
+    .banking{
+        flex-wrap: wrap;
+        justify-content: space-around;
+        gap: 30px;
+    }
+
+    .bar{
+        display: block;
+    }
+
+    .list{
+        position: absolute;
+        flex-direction: column;
+        top: 0;
+        right: 0;
+        padding: 40px;
+        background-color: var(--text);
+        height: 100vh;
+        transform: translateY(-100%);
+        transition: .5s;
+    }
+    .list__link{
+        color: white;
+    }
+    .fa-times{
+        color: white;
+    }
+
+    #menu:checked~.list{
+        transform: translateY(0);
+    }
+}
